@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#F5EEDB">
+    <meta name="description" content="Descubre el catálogo de temporada de Denis's Bakery y aparta tus postres navideños.">
+    <title>Oferta Navideña | Denis's Bakery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="oferta-navidena.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body class="holiday-page">
+    <header class="holiday-header">
+      <div class="holiday-shell holiday-header__inner">
+        <a class="holiday-wordmark" href="index.html">DENIS'S <span>BAKERY</span></a>
+        <a class="holiday-return" href="index.html">← Volver al sitio</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="holiday-hero" aria-labelledby="holiday-title">
+        <span class="holiday-hero__spark holiday-hero__spark--one" aria-hidden="true">✦</span>
+        <span class="holiday-hero__spark holiday-hero__spark--two" aria-hidden="true">✧</span>
+        <!-- Adornos opcionales: quita hidden para mostrarlos y reemplaza cada archivo desde img/navidad/decoracion/. -->
+        <figure class="holiday-image-slot holiday-decoration holiday-decoration--santa" data-placeholder="Santa Claus" hidden><img src="img/navidad/decoracion/santa.png" alt="Adorno navideño de Santa Claus" loading="lazy"></figure>
+        <figure class="holiday-image-slot holiday-decoration holiday-decoration--reno" data-placeholder="Reno" hidden><img src="img/navidad/decoracion/reno.png" alt="Adorno navideño de reno" loading="lazy"></figure>
+        <figure class="holiday-image-slot holiday-decoration holiday-decoration--pino" data-placeholder="Pino" hidden><img src="img/navidad/decoracion/pino.png" alt="Adorno navideño de pino" loading="lazy"></figure>
+        <figure class="holiday-image-slot holiday-decoration holiday-decoration--esferas" data-placeholder="Esferas" hidden><img src="img/navidad/decoracion/esferas.png" alt="Esferas navideñas decorativas" loading="lazy"></figure>
+        <figure class="holiday-image-slot holiday-decoration holiday-decoration--galletas" data-placeholder="Galletas navideñas" hidden><img src="img/navidad/decoracion/galletas.png" alt="Galletas decoradas de Navidad" loading="lazy"></figure>
+        <div class="holiday-shell holiday-hero__content">
+          <p class="holiday-kicker"><span></span> Catálogo especial · Temporada navideña <span></span></p>
+          <h1 id="holiday-title">El postre que se robará la Navidad, aparta el tuyo</h1>
+          <p class="holiday-hero__intro">Preparaciones hechas con cariño para compartir, regalar y celebrar.</p>
+          <a class="holiday-hero__link" href="#catalogo">Descubrir las ofertas <span aria-hidden="true">↓</span></a>
+        </div>
+      </section>
+
+      <section class="holiday-catalog" id="catalogo" aria-labelledby="catalog-title">
+        <div class="holiday-shell">
+          <div class="holiday-section-heading">
+            <p class="holiday-kicker"><span></span> Edición limitada <span></span></p>
+            <h2 id="catalog-title">Dulces para <em>celebrar</em></h2>
+            <p>Elige tu favorito y envíanos tu pedido por WhatsApp.</p>
+          </div>
+
+          <!-- Reemplaza los src img/navidad/NN-nombre.jpg por tus fotos de producto. -->
+          <div class="holiday-grid">
+            <article class="holiday-product">
+              <figure class="holiday-image-slot holiday-product__image" data-placeholder="01 · Caja Kids">
+                <img src="img/navidad/01-caja-kids.jpg" alt="Caja Kids, kit de galletas para decorar" loading="lazy">
+                <span class="holiday-product__number">01</span>
+              </figure>
+              <div class="holiday-product__body"><p class="holiday-product__type">Para decorar y compartir</p><h3>Caja Kids</h3>
+                <div class="holiday-variants">
+                  <div class="holiday-variant"><span>Kit 5 pz</span><strong>$110</strong><a class="holiday-order order-button" href="#" data-product="Caja Kids · Kit 5 pz · $110" aria-label="Pedir Caja Kids, kit 5 piezas, 110 pesos">Pedir ↗</a></div>
+                  <div class="holiday-variant"><span>Kit 8 pz</span><strong>$150</strong><a class="holiday-order order-button" href="#" data-product="Caja Kids · Kit 8 pz · $150" aria-label="Pedir Caja Kids, kit 8 piezas, 150 pesos">Pedir ↗</a></div>
+                </div>
+              </div>
+            </article>
+
+            <article class="holiday-product">
+              <figure class="holiday-image-slot holiday-product__image" data-placeholder="02 · Casa Kids">
+                <img src="img/navidad/02-casa-kids.jpg" alt="Casa Kids decorada para Navidad" loading="lazy">
+                <span class="holiday-product__number">02</span>
+              </figure>
+              <div class="holiday-product__body"><p class="holiday-product__type">Un detalle para armar</p><h3>Casa Kids</h3>
+                <div class="holiday-variants">
+                  <div class="holiday-variant"><span>Chica</span><strong>$130</strong><a class="holiday-order order-button" href="#" data-product="Casa Kids · Chica · $130" aria-label="Pedir Casa Kids chica, 130 pesos">Pedir ↗</a></div>
+                  <div class="holiday-variant"><span>Mediana</span><strong>$150</strong><a class="holiday-order order-button" href="#" data-product="Casa Kids · Mediana · $150" aria-label="Pedir Casa Kids mediana, 150 pesos">Pedir ↗</a></div>
+                </div>
+              </div>
+            </article>
+
+            <article class="holiday-product">
+              <figure class="holiday-image-slot holiday-product__image" data-placeholder="03 · Trufas">
+                <img src="img/navidad/03-trufas.jpg" alt="Trufas artesanales de temporada" loading="lazy">
+                <span class="holiday-product__number">03</span>
+              </figure>
+              <div class="holiday-product__body"><p class="holiday-product__type">Bocados de celebración</p><h3>Trufas</h3>
+                <div class="holiday-variants">
+                  <div class="holiday-variant"><span>Clásicas · 8 pz</span><strong>$150</strong><a class="holiday-order order-button" href="#" data-product="Trufas clásicas · 8 piezas · $150" aria-label="Pedir trufas clásicas, 8 piezas, 150 pesos">Pedir ↗</a></div>
+                  <div class="holiday-variant"><span>Envinadas · 12 pz</span><strong>$210</strong><a class="holiday-order order-button" href="#" data-product="Trufas envinadas · 12 piezas · $210" aria-label="Pedir trufas envinadas, 12 piezas, 210 pesos">Pedir ↗</a></div>
+                </div>
+              </div>
+            </article>
+
+            <article class="holiday-product">
+              <figure class="holiday-image-slot holiday-product__image" data-placeholder="04 · Tarta Vasca">
+                <img src="img/navidad/04-tarta-vasca.jpg" alt="Tarta Vasca de textura cremosa" loading="lazy">
+                <span class="holiday-product__number">04</span>
+              </figure>
+              <div class="holiday-product__body"><p class="holiday-product__type">Dorada por fuera, suave al centro</p><h3>Tarta Vasca</h3>
+                <div class="holiday-variants"><div class="holiday-variant"><span>6–8 personas</span><strong>$400</strong><a class="holiday-order order-button" href="#" data-product="Tarta Vasca · 6–8 personas · $400" aria-label="Pedir Tarta Vasca para 6 a 8 personas, 400 pesos">Pedir ↗</a></div></div>
+              </div>
+            </article>
+
+            <article class="holiday-product">
+              <figure class="holiday-image-slot holiday-product__image" data-placeholder="05 · Cheesecake de Frutos Rojos">
+                <img src="img/navidad/05-cheesecake-frutos-rojos.jpg" alt="Cheesecake de frutos rojos para compartir" loading="lazy">
+                <span class="holiday-product__number">05</span>
+              </figure>
+              <div class="holiday-product__body"><p class="holiday-product__type">Frutal y cremoso</p><h3>Cheesecake de Frutos Rojos</h3>
+                <div class="holiday-variants"><div class="holiday-variant"><span>8–10 personas</span><strong>$400</strong><a class="holiday-order order-button" href="#" data-product="Cheesecake de Frutos Rojos · 8–10 personas · $400" aria-label="Pedir cheesecake de frutos rojos para 8 a 10 personas, 400 pesos">Pedir ↗</a></div></div>
+              </div>
+            </article>
+
+            <article class="holiday-product">
+              <figure class="holiday-image-slot holiday-product__image" data-placeholder="06 · Cheesecake Tortuga">
+                <img src="img/navidad/06-cheesecake-tortuga.jpg" alt="Cheesecake Tortuga con chocolate y caramelo" loading="lazy">
+                <span class="holiday-product__number">06</span>
+              </figure>
+              <div class="holiday-product__body"><p class="holiday-product__type">Chocolate, caramelo y nuez</p><h3>Cheesecake Tortuga</h3>
+                <div class="holiday-variants"><div class="holiday-variant"><span>8–10 personas</span><strong>$480</strong><a class="holiday-order order-button" href="#" data-product="Cheesecake Tortuga · 8–10 personas · $480" aria-label="Pedir cheesecake Tortuga para 8 a 10 personas, 480 pesos">Pedir ↗</a></div></div>
+              </div>
+            </article>
+
+            <article class="holiday-product">
+              <figure class="holiday-image-slot holiday-product__image" data-placeholder="07 · Flan de Café">
+                <img src="img/navidad/07-flan-cafe.jpg" alt="Flan de café de temporada" loading="lazy">
+                <span class="holiday-product__number">07</span>
+              </figure>
+              <div class="holiday-product__body"><p class="holiday-product__type">Notas suaves de café</p><h3>Flan de Café</h3>
+                <div class="holiday-variants"><div class="holiday-variant"><span>8–10 personas</span><strong>$400</strong><a class="holiday-order order-button" href="#" data-product="Flan de Café · 8–10 personas · $400" aria-label="Pedir flan de café para 8 a 10 personas, 400 pesos">Pedir ↗</a></div></div>
+              </div>
+            </article>
+
+            <article class="holiday-product">
+              <figure class="holiday-image-slot holiday-product__image" data-placeholder="08 · Flan de Cajeta">
+                <img src="img/navidad/08-flan-cajeta.jpg" alt="Flan de cajeta para compartir" loading="lazy">
+                <span class="holiday-product__number">08</span>
+              </figure>
+              <div class="holiday-product__body"><p class="holiday-product__type">Un clásico para la mesa</p><h3>Flan de Cajeta</h3>
+                <div class="holiday-variants"><div class="holiday-variant"><span>8–10 personas</span><strong>$400</strong><a class="holiday-order order-button" href="#" data-product="Flan de Cajeta · 8–10 personas · $400" aria-label="Pedir flan de cajeta para 8 a 10 personas, 400 pesos">Pedir ↗</a></div></div>
+              </div>
+            </article>
+
+            <article class="holiday-product">
+              <figure class="holiday-image-slot holiday-product__image" data-placeholder="09 · Galletas NY">
+                <img src="img/navidad/09-galletas-ny.jpg" alt="Galletas estilo New York recién horneadas" loading="lazy">
+                <span class="holiday-product__number">09</span>
+              </figure>
+              <div class="holiday-product__body"><p class="holiday-product__type">Grandes, suaves y recién horneadas</p><h3>Galletas NY</h3>
+                <div class="holiday-variants">
+                  <div class="holiday-variant"><span>5 pz</span><strong>$100</strong><a class="holiday-order order-button" href="#" data-product="Galletas NY · 5 piezas · $100" aria-label="Pedir 5 galletas NY, 100 pesos">Pedir ↗</a></div>
+                  <div class="holiday-variant"><span>10 pz</span><strong>$180</strong><a class="holiday-order order-button" href="#" data-product="Galletas NY · 10 piezas · $180" aria-label="Pedir 10 galletas NY, 180 pesos">Pedir ↗</a></div>
+                </div>
+              </div>
+            </article>
+
+            <article class="holiday-product">
+              <figure class="holiday-image-slot holiday-product__image" data-placeholder="10 · Strudel de Manzana">
+                <img src="img/navidad/10-strudel-manzana.jpg" alt="Strudel de manzana con especias" loading="lazy">
+                <span class="holiday-product__number">10</span>
+              </figure>
+              <div class="holiday-product__body"><p class="holiday-product__type">Manzana y especias de temporada</p><h3>Strudel de Manzana</h3>
+                <div class="holiday-variants">
+                  <div class="holiday-variant"><span>25 cm</span><strong>$350</strong><a class="holiday-order order-button" href="#" data-product="Strudel de Manzana · 25 cm · $350" aria-label="Pedir strudel de manzana de 25 centímetros, 350 pesos">Pedir ↗</a></div>
+                  <div class="holiday-variant"><span>40 cm</span><strong>$600</strong><a class="holiday-order order-button" href="#" data-product="Strudel de Manzana · 40 cm · $600" aria-label="Pedir strudel de manzana de 40 centímetros, 600 pesos">Pedir ↗</a></div>
+                </div>
+              </div>
+            </article>
+
+            <article class="holiday-product">
+              <figure class="holiday-image-slot holiday-product__image" data-placeholder="11 · Pastel de Zanahoria">
+                <img src="img/navidad/11-pastel-zanahoria.jpg" alt="Pastel de zanahoria con betún" loading="lazy">
+                <span class="holiday-product__number">11</span>
+              </figure>
+              <div class="holiday-product__body"><p class="holiday-product__type">Especiado y muy casero</p><h3>Pastel de Zanahoria</h3>
+                <div class="holiday-variants">
+                  <div class="holiday-variant"><span>6–8 personas</span><strong>$300</strong><a class="holiday-order order-button" href="#" data-product="Pastel de Zanahoria · 6–8 personas · $300" aria-label="Pedir pastel de zanahoria para 6 a 8 personas, 300 pesos">Pedir ↗</a></div>
+                  <div class="holiday-variant"><span>10–12 personas</span><strong>$600</strong><a class="holiday-order order-button" href="#" data-product="Pastel de Zanahoria · 10–12 personas · $600" aria-label="Pedir pastel de zanahoria para 10 a 12 personas, 600 pesos">Pedir ↗</a></div>
+                </div>
+              </div>
+            </article>
+
+            <article class="holiday-product">
+              <figure class="holiday-image-slot holiday-product__image" data-placeholder="12 · Panqué de Blueberry">
+                <img src="img/navidad/12-panque-blueberry.jpg" alt="Panqué de blueberry para compartir" loading="lazy">
+                <span class="holiday-product__number">12</span>
+              </figure>
+              <div class="holiday-product__body"><p class="holiday-product__type">Único tamaño</p><h3>Panqué de Blueberry</h3>
+                <div class="holiday-variants"><div class="holiday-variant"><span>Único tamaño</span><strong>$320</strong><a class="holiday-order order-button" href="#" data-product="Panqué de Blueberry · Único tamaño · $320" aria-label="Pedir panqué de blueberry, 320 pesos">Pedir ↗</a></div></div>
+              </div>
+            </article>
+          </div>
+
+          <div class="holiday-order-cta">
+            <p>¿Ya elegiste el postre para tu celebración?</p>
+            <a class="holiday-button whatsapp-link" href="#" data-message="¡Hola! Quiero apartar un postre de la oferta navideña de Denis's Bakery. ¿Me ayudan con mi pedido?">Hacer pedido por WhatsApp <span aria-hidden="true">↗</span></a>
+            <small>Pedidos al 55 1110 4888</small>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="holiday-footer">
+      <div class="holiday-shell"><a class="holiday-wordmark" href="index.html">DENIS'S <span>BAKERY</span></a><span>© <span id="current-year">2026</span> Denis's Bakery · Hecho con cariño</span></div>
+    </footer>
+  </body>
+</html>
