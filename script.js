@@ -65,6 +65,25 @@ filterButtons.forEach((button) => {
   });
 });
 
+const crepeTabs = document.querySelectorAll('[data-crepe-tab]');
+const crepePanels = document.querySelectorAll('[data-crepe-panel]');
+
+crepeTabs.forEach((tab) => {
+  tab.addEventListener('click', () => {
+    const selectedTab = tab.dataset.crepeTab;
+
+    crepeTabs.forEach((item) => {
+      const isSelected = item === tab;
+      item.classList.toggle('is-active', isSelected);
+      item.setAttribute('aria-selected', String(isSelected));
+    });
+
+    crepePanels.forEach((panel) => {
+      panel.hidden = panel.dataset.crepePanel !== selectedTab;
+    });
+  });
+});
+
 function createWhatsAppUrl(message) {
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
 }
@@ -99,3 +118,25 @@ document.querySelectorAll('.holiday-image-slot img').forEach((image) => {
 
 const currentYear = document.querySelector('#current-year');
 if (currentYear) currentYear.textContent = new Date().getFullYear();
+
+const animatedTitles = [
+  document.querySelector('#hero-title'),
+  document.querySelector('#story-title'),
+  document.querySelector('#menu-title'),
+  document.querySelector('#contact-title'),
+].filter(Boolean);
+const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+if (animatedTitles.length && !prefersReducedMotion.matches) {
+  if ('IntersectionObserver' in window) {
+    const titleObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        entry.target.classList.toggle('is-visible', entry.isIntersecting);
+      });
+    }, { threshold: 0.2 });
+
+    animatedTitles.forEach((title) => titleObserver.observe(title));
+  } else {
+    animatedTitles.forEach((title) => title.classList.add('is-visible'));
+  }
+}
